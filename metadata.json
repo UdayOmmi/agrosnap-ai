@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AgroSnap",
+  "description": "AI-powered plant disease detection and agricultural assistant. Snap a photo of a leaf to get instant diagnosis, recovery plans, and fertilizer recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
